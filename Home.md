@@ -13,7 +13,7 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 
 ![grafik](https://github.com/HASKI-RAK/setup/assets/49634213/a2d2d442-5849-423d-9d3e-1cdced0bf6b4)
 
-* Set the tool settings according to your setup and the picture below
+* Set the tool settings according to your setup and the picture below (URLs including https://)
 
 ![grafik](https://github.com/HASKI-RAK/setup/assets/49634213/634718ca-50ae-4d87-bdda-5427d254c231)
 
