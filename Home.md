@@ -44,7 +44,7 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Take the public and the secret key and encode them as Base64 in the format `<public_key>:<secret_key>`
 * Navigate to the `frontend/config` folder and adjust the `env.production.json` file to your needs. Add the LRS base64-encoded key here with the prefix `Basic `
 * Next, start the Frontend Container in the `frontend` folder with `docker compose up -d`
-* Navigate back to your Moodle System online and install the HASKI Minimal Theme Plug-In in your installation
+* Navigate back to your Moodle System online and install the [HASKI Minimal Theme Plug-In](https://github.com/HASKI-RAK/theme_haskiminimal) in your installation
 * Select the HASKI Minimal Design as default design
 * Install the Moodle xAPI-Plug-In in your installation
 * Setup the Plugin with the following data:
