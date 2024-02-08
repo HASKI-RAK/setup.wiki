@@ -3,7 +3,7 @@
 This Wiki should help you to set up the HASKI System in total with the Repository. It will cover the different steps you have to undertake to run the system.
 
 ***
-## Setup Steps
+# Setup Steps
 * Start the Traefik container in the `traefik` folder with `docker compose up -d`
 * Generate the keys for the Backend (follow the instructions [here](https://github.com/HASKI-RAK/HASKI-Backend#setup)) in the `backend/keys` folder
 * Start the Moodle Container in the Moodle folder with `docker compose up -d`
@@ -57,7 +57,7 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Enable the xAPI-Plug-In
 
 ***
-## Fill the HASKI System with data
+# Fill the HASKI System with data
 * Create users within the Moodle system
 * Add all needed users to the course
 * Create topic-sections for your course
@@ -65,11 +65,15 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Add the data to the HASKI DB
 
 ***
-## FAQ
-**How can I find the IDs in Moodle?**
+# FAQ
+_**How can I find the IDs in Moodle?**_
+
 To find the IDs in Moodle, hover over the user/the course/ the learning element to see the link preview. Within the link, you typically find something like "id=xyz", where xyz is a number and the needed lms_id.
 
-**What tables do I need to fill in the HASKI DB and in which order?**
+
+
+_**What tables do I need to fill in the HASKI DB and in which order?**_
+
 In order to run a minimum filled HASKI System, follow these steps and fill the tables in this order:
 * _haski_user_
 * _teacher_/_course_creator_/_student_/_admin_
