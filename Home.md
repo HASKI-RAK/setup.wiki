@@ -55,3 +55,11 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Check all boxes in the `Filter logs` section
 * Save the changes
 * Enable the xAPI-Plug-In
+
+***
+## Fill the HASKI System with data
+* Create users within the Moodle system
+* Add all needed users to the course
+* Create topic-sections for your course
+* Upload all learning elements to the course
+* Add the data to the HASKI DB
