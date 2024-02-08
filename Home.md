@@ -63,3 +63,31 @@ This Wiki should help you to set up the HASKI System in total with the Repositor
 * Create topic-sections for your course
 * Upload all learning elements to the course
 * Add the data to the HASKI DB
+
+***
+## FAQ
+**How can I find the IDs in Moodle?**
+To find the IDs in Moodle, hover over the user/the course/ the learning element to see the link preview. Within the link, you typically find something like "id=xyz", where xyz is a number and the needed lms_id.
+
+**What tables do I need to fill in the HASKI DB and in which order?**
+In order to run a minimum filled HASKI System, follow these steps and fill the tables in this order:
+* _haski_user_
+* _teacher_/_course_creator_/_student_/_admin_
+* _settings_
+* _course_
+* _course_creator_course_
+* _topic_
+* _course_topic_
+* _learning_element_
+* _topic_learning_element_
+* _learning_characteristics_
+* _learning_style_
+* _knowledge_
+* _learning_analytics_
+* _learning_strategy_
+* _student_course_
+* _student_topic_
+* _learning_path_ (if needed for e.g. standard learning paths or questionnaire topics, otherwise no need to fill)
+* _learning_path_learning_element_ (if needed for e.g. standard learning paths or questionnaire topics, otherwise no need to fill)
+
+All other tables are optional and don't need to be filled to run HASKI. They will be filled out by the system during run time.
